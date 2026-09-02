@@ -1,5 +1,5 @@
 [build]
-  command = "npm run build"
+  command = "npx tsc --noEmit -p tsconfig.app.json && vite build"
   publish = "dist"
 
 [[redirects]]
