@@ -16,8 +16,7 @@ export function Navigation() {
       <motion.div className="scroll-progress" style={{ scaleX: scrollYProgress }} />
       <header className="site-header">
         <a className="brand-mark" href="#top" aria-label="Back to top" data-cursor="top">
-          <span>AR</span>
-          <i />
+          <img src="/favicon.jpg" alt="" />
         </a>
         <nav aria-label="Primary navigation">
           {links.map((link) => (

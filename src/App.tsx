@@ -163,8 +163,7 @@ function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1, duration: 0.6 }}
               >
-                <span><i /> Islamabad, Pakistan</span>
-                <span>Muslim · Builder · Independent thinker</span>
+                
               </motion.div>
 
               <h1 id="hero-title">
