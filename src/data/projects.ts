@@ -30,7 +30,7 @@ export const featuredProjects: Project[] = [
     role: 'Founder · Product direction · Development',
     status: 'Live · In development',
     description:
-      'A survey platform for organizations that need faster creation, deeper customization, and AI-assisted response intelligence—not another lifeless form.',
+      'A survey platform for organizations that need faster creation, deeper customization, and AI-assisted response intelligence not another lifeless form.',
     href: 'https://opinionpoll.pk/',
     accent: '#9bd2ff',
     featured: true,
@@ -67,19 +67,19 @@ export const labProjects: Project[] = [
     name: 'Taqwa',
     eyebrow: 'Habit companion',
     role: 'Concept · Mobile product',
-    status: 'Deferred',
+    status: 'Complete, Classified',
     description:
-      'An early app concept for taking control of habits. Paused deliberately while the larger mission develops.',
+      'An application that helps you build a habit of daily reflection and self-accountability, with a focus on spiritual growth and personal development.',
     accent: '#e9c46a',
   },
   {
     id: 'study-vault',
     name: 'StudyVault',
     eyebrow: 'Collaborative study',
-    role: 'React Native experiment',
-    status: 'Archived prototype',
+    role: 'React Native Application',
+    status: 'Archived but public',
     description:
-      'A collaborative study app explored as a mobile prototype, then openly archived when the idea no longer felt worth pursuing.',
+      'A mobile application that allows students to be able to access all the study platforms in one place, including websites, resources and AI study Assistants',
     href: 'https://github.com/peacelover3/StudyVault',
     accent: '#84a7ff',
   },
@@ -91,7 +91,7 @@ export const labProjects: Project[] = [
     status: 'Completed experiment',
     description:
       'A compact game-jam project: a reminder that learning can happen by shipping something playful and small.',
-    href: 'https://github.com/peacelover3/PixelDash',
+    href: 'https://peacelover3.itch.io/pixelsdash',
     accent: '#ff9b8f',
   },
   {
@@ -102,7 +102,7 @@ export const labProjects: Project[] = [
     status: 'Public build',
     description:
       'A personalized space-adventure game exploring choice, atmosphere, and interactive storytelling.',
-    href: 'https://github.com/peacelover3/SpaceVenture',
+    href: 'https://space-wars-phi.vercel.app/',
     accent: '#72ddf7',
   },
   {
@@ -110,10 +110,21 @@ export const labProjects: Project[] = [
     name: 'IOAI',
     eyebrow: 'Web experiment',
     role: 'Exploration',
-    status: 'Public repository',
+    status: 'Public',
     description:
       'One of the smaller public experiments in a much wider private and local archive of things built to test an idea.',
-    href: 'https://github.com/peacelover3/IOAI',
+    href: 'https://ioaipak.netlify.app/',
     accent: '#d8f3a7',
   },
+  // {
+  //   id: 'Shadows',
+  //   name: 'Shadows',
+  //   eyebrow: 'My team',
+  //   role: 'Team Website',
+  //   status: 'Public',
+  //   description:
+  //     'One of the very first websites I made, This one was for my Minrcraft team, Shadows. Be ready to wait it is slow as heck',
+  //   href: 'https://shadowsop.netlify.app/',
+  //   accent: '#b7f3a7',
+  // },
 ]

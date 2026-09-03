@@ -192,7 +192,7 @@ function App() {
               >
                 <p>
                   I question what others accept and try to do good without losing myself in the noise.
-                  Online, I am <strong>Peace</strong> — <span>@peacelover3</span>.
+                  Online, I am <strong>Peace</strong>   <span>@peacelover3</span>.
                 </p>
                 <div className="hero-actions">
                   <a className="primary-button" href="#work" data-cursor="view">
@@ -255,8 +255,7 @@ function App() {
               viewport={{ once: true, margin: '-15%' }}
               transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
             >
-              “I refuse to be <em>controlled</em> or to lose my mind. I would rather build a way out—and
-              leave the door open for someone else.”
+              “I refuse to be <em>controlled</em> or to lose my mind.”
             </motion.blockquote>
             <div className="manifesto-notes">
               <motion.p
@@ -265,8 +264,7 @@ function App() {
                 viewport={{ once: true }}
                 transition={{ delay: 0.2, duration: 0.7 }}
               >
-                Faith is not a badge on my work. It is the filter before the work begins: what is worth
-                making, what is worth refusing, and who I am trying to become while I build it.
+                I believe the world is a better place when people are free to think, build, and speak without losing themselves. I try to live by that principle.
               </motion.p>
               <motion.div
                 className="verse-card"
@@ -286,9 +284,9 @@ function App() {
         <section className="work-section content-section" id="work">
           <SectionHeading
             index="01"
-            eyebrow="Selected work"
-            title="The things that deserve the front page."
-            copy="Not every experiment needs a victory speech. These are the projects closest to the person I am becoming."
+            eyebrow="Featured work"
+            title="Some of the projects that have shaped my path."
+            copy="Not always perfect, but always real, always human, and always built with a reason. The work is not a resume rather a record"
           />
           <div className="featured-grid">
             {featuredProjects.map((project, index) => (
@@ -324,7 +322,7 @@ function App() {
           <SectionHeading
             index="02"
             eyebrow="The lab"
-            title="Built, tested, paused, learned from."
+            title="A little bit peek into my experiments and side projects."
             copy="A project can be useful even when it does not become a company. The honest status stays attached."
           />
           <div className="lab-grid">
@@ -338,10 +336,20 @@ function App() {
           <div className="ticker-track">
             {[0, 1].map((group) => (
               <div className="ticker-group" key={group}>
-                <span>think critically</span><i />
-                <span>build deliberately</span><i />
-                <span>speak honestly</span><i />
-                <span>stay human</span><i />
+                <span>Think</span><i />
+                <span>Question</span><i />
+                <span>Be-Honest</span><i />
+                <span>Be-Human</span><i />
+                <span>Think</span><i />
+                <span>Question</span><i />
+                <span>Be-Honest</span><i />
+                <span>Be-Human</span><i />
+                <span>Think</span><i />
+                <span>Question</span><i />
+                <span>Be-Honest</span><i />
+                <span>Be-Human</span><i />
+                <span>Think</span><i />
+               
               </div>
             ))}
           </div>
@@ -351,8 +359,9 @@ function App() {
           <SectionHeading
             index="03"
             eyebrow="Beyond the screen"
-            title="I am not the laptop people mistake me for."
-            copy="The code is only one outlet. The same instinct shows up wherever there is a room, a difficult idea, or a limit worth testing."
+            title="I am not the person people mistake me for."
+            copy="I just do coding because I like to, but I am not a person who is only behind a screen. I like to meet people, debate ideas, and speak in public. You can invite me too,
+            If you have something worth working on..."
           />
 
           <div className="misread-grid">
@@ -375,7 +384,7 @@ function App() {
             >
               <span>THE ACTUAL PERSON</span>
               <p>
-                I like meeting people, debating ideas, speaking in public, and saying what I believe—even
+                I like meeting people, debating ideas, speaking in public, and saying what I believe even
                 when the person across from me has authority. Directness is not distance.
               </p>
             </motion.div>
@@ -422,12 +431,12 @@ function App() {
               {
                 number: '02',
                 title: 'Purpose before applause.',
-                copy: 'I do not need every project to become popular. I need the reason for building it to survive an honest question.',
+                copy: 'I do not need every project to become popular (I dont even want to lol). I need the reason for building it to survive an honest question.',
               },
               {
                 number: '03',
                 title: 'Become the prayer.',
-                copy: 'Everyone wants the right people in their life. I would rather do the harder work: become the answer to someone’s prayer.',
+                copy: 'Everyone wants the right people in their life. But no one wants to be that right person: become the answer to someone’s prayer.',
               },
             ].map((principle, index) => (
               <motion.article
@@ -451,7 +460,7 @@ function App() {
             <div className="contact-intro">
               <span>05 / THE NEXT CONVERSATION</span>
               <h2>Different people arrive here for different reasons.</h2>
-              <p>Choose yours. The destination is still a real conversation—not a funnel.</p>
+              <p>Choose yours. The destination is still a real conversation not a funnel.</p>
             </div>
 
             <div className="path-tabs" role="tablist" aria-label="Choose how you want to connect">
@@ -482,7 +491,7 @@ function App() {
                   <p>{selectedConnection.copy}</p>
                   <a
                     className="contact-button"
-                    href={`mailto:abdulrahman.tech@proton.me?subject=${encodeURIComponent(`${selectedConnection.label} — portfolio conversation`)}`}
+                    href={`mailto:abdulrahman.tech@proton.me?subject=${encodeURIComponent(`${selectedConnection.label}   portfolio conversation`)}`}
                     data-cursor="write"
                   >
                     {selectedConnection.cta} <Mail size={18} aria-hidden="true" />
@@ -493,7 +502,7 @@ function App() {
 
             <div className="availability-note">
               <i />
-              <p><strong>Not available for conventional employment.</strong> Open to meaningful conversations, collaborations, and ideas I genuinely believe in.</p>
+              <p><strong>Not Looking for job, BUT looking for meaningful opportunities.</strong> Open to meaningful conversations, collaborations, and ideas I genuinely believe in.</p>
             </div>
           </div>
         </section>
@@ -508,8 +517,9 @@ function App() {
           <div className="footer-links">
             <ExternalLink href="https://github.com/peacelover3"><Github aria-hidden="true" /> GitHub</ExternalLink>
             <ExternalLink href="https://instagram.com/peaceloverr3"><Instagram aria-hidden="true" /> Instagram</ExternalLink>
-            <ExternalLink href="https://youtube.com/@peacelover3"><Youtube aria-hidden="true" /> YouTube</ExternalLink>
+            <ExternalLink href="https://youtube.com/@peaceloverr3"><Youtube aria-hidden="true" /> YouTube</ExternalLink>
             <ExternalLink href="https://peacelover3.itch.io"><Code2 aria-hidden="true" /> itch.io</ExternalLink>
+            <ExternalLink href="https://peaceprojection.netlify.app/"><Code2 aria-hidden="true" /> Peace Projection</ExternalLink>
           </div>
         </div>
         <div className="footer-bottom">
