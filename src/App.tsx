@@ -155,11 +155,12 @@ function App() {
 
   return (
     <div className="site-shell" id="top">
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <BackgroundCanvas />
       <CustomCursor />
       <Navigation />
 
-      <main>
+      <main id="main-content">
         <section className="hero-section" aria-labelledby="hero-title">
           <motion.div className="hero-inner" style={{ y: heroY, opacity: heroOpacity }}>
             <motion.div
