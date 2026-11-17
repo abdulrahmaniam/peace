@@ -23,6 +23,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 96px;
   scrollbar-color: var(--teal) #071310;
   scrollbar-width: thin;
 }

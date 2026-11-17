@@ -5,6 +5,8 @@ export function CustomCursor() {
   const ringRef = useRef<HTMLDivElement>(null)
   const [active, setActive] = useState(false)
   const [label, setLabel] = useState('')
+  const activeRef = useRef(false)
+  const labelRef = useRef('')
 
   useEffect(() => {
     if (window.matchMedia('(pointer: coarse)').matches) return
@@ -21,8 +23,18 @@ export function CustomCursor() {
       const target = (event.target as HTMLElement | null)?.closest<HTMLElement>(
         'a, button, [data-cursor]',
       )
-      setActive(Boolean(target))
-      setLabel(target?.dataset.cursor ?? '')
+      const nextActive = Boolean(target)
+      const nextLabel = target?.dataset.cursor ?? ''
+
+      // Avoid re-rendering React on every pointer move; only update on change.
+      if (nextActive !== activeRef.current) {
+        activeRef.current = nextActive
+        setActive(nextActive)
+      }
+      if (nextLabel !== labelRef.current) {
+        labelRef.current = nextLabel
+        setLabel(nextLabel)
+      }
     }
 
     const animate = () => {

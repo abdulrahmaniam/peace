@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { Fragment, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
 import {
   ArrowDown,
@@ -137,10 +137,21 @@ type ConnectionPath = keyof typeof connectionPaths
 function App() {
   const reducedMotion = useReducedMotion()
   const [connectionPath, setConnectionPath] = useState<ConnectionPath>('student')
+  const tabRefs = useRef<Array<HTMLButtonElement | null>>([])
+  const connectionKeys = Object.keys(connectionPaths) as ConnectionPath[]
   const { scrollYProgress } = useScroll()
   const heroY = useTransform(scrollYProgress, [0, 0.18], [0, reducedMotion ? 0 : 120])
   const heroOpacity = useTransform(scrollYProgress, [0, 0.16], [1, 0.18])
   const selectedConnection = connectionPaths[connectionPath]
+
+  const moveTab = (event: KeyboardEvent<HTMLButtonElement>, index: number) => {
+    const direction = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0
+    if (!direction) return
+    event.preventDefault()
+    const next = (index + direction + connectionKeys.length) % connectionKeys.length
+    setConnectionPath(connectionKeys[next])
+    tabRefs.current[next]?.focus()
+  }
 
   return (
     <div className="site-shell" id="top">
@@ -163,7 +174,8 @@ function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1, duration: 0.6 }}
               >
-                
+                <span><i /> Islamabad, Pakistan</span>
+                <span>Founder · builder · independent thinker</span>
               </motion.div>
 
               <h1 id="hero-title">
@@ -192,7 +204,7 @@ function App() {
               >
                 <p>
                   I question what others accept and try to do good without losing myself in the noise.
-                  Online, I am <strong>Peace</strong>   <span>@peacelover3</span>.
+                  Online, I am <strong>Peace</strong> <span>@peacelover3</span>.
                 </p>
                 <div className="hero-actions">
                   <a className="primary-button" href="#work" data-cursor="view">
@@ -336,20 +348,11 @@ function App() {
           <div className="ticker-track">
             {[0, 1].map((group) => (
               <div className="ticker-group" key={group}>
-                <span>Think</span><i />
-                <span>Question</span><i />
-                <span>Be-Honest</span><i />
-                <span>Be-Human</span><i />
-                <span>Think</span><i />
-                <span>Question</span><i />
-                <span>Be-Honest</span><i />
-                <span>Be-Human</span><i />
-                <span>Think</span><i />
-                <span>Question</span><i />
-                <span>Be-Honest</span><i />
-                <span>Be-Human</span><i />
-                <span>Think</span><i />
-               
+                {['Think', 'Question', 'Be honest', 'Be human', 'Think', 'Question', 'Be honest', 'Be human', 'Think', 'Question', 'Be honest', 'Be human'].map((word, index) => (
+                  <Fragment key={`${word}-${index}`}>
+                    <span>{word}</span><i />
+                  </Fragment>
+                ))}
               </div>
             ))}
           </div>
@@ -360,8 +363,7 @@ function App() {
             index="03"
             eyebrow="Beyond the screen"
             title="I am not the person people mistake me for."
-            copy="I just do coding because I like to, but I am not a person who is only behind a screen. I like to meet people, debate ideas, and speak in public. You can invite me too,
-            If you have something worth working on..."
+            copy="I just do coding because I like to, but I am not a person who is only behind a screen. I like to meet people, debate ideas, and speak in public. You can invite me too if you have something worth working on."
           />
 
           <div className="misread-grid">
@@ -464,20 +466,30 @@ function App() {
             </div>
 
             <div className="path-tabs" role="tablist" aria-label="Choose how you want to connect">
-              {(Object.keys(connectionPaths) as ConnectionPath[]).map((path) => (
+              {connectionKeys.map((path, index) => (
                 <button
                   type="button"
                   role="tab"
+                  id={`path-tab-${path}`}
                   aria-selected={connectionPath === path}
+                  aria-controls="connection-panel"
+                  tabIndex={connectionPath === path ? 0 : -1}
                   key={path}
+                  ref={(element) => { tabRefs.current[index] = element }}
                   onClick={() => setConnectionPath(path)}
+                  onKeyDown={(event) => moveTab(event, index)}
                 >
                   {connectionPaths[path].label}
                 </button>
               ))}
             </div>
 
-            <div className="path-content" role="tabpanel">
+            <div
+              className="path-content"
+              id="connection-panel"
+              role="tabpanel"
+              aria-labelledby={`path-tab-${connectionPath}`}
+            >
               <AnimatePresence mode="wait">
                 <motion.div
                   key={connectionPath}
@@ -491,7 +503,7 @@ function App() {
                   <p>{selectedConnection.copy}</p>
                   <a
                     className="contact-button"
-                    href={`mailto:abdulrahman.tech@proton.me?subject=${encodeURIComponent(`${selectedConnection.label}   portfolio conversation`)}`}
+                    href={`mailto:abdulrahman.tech@proton.me?subject=${encodeURIComponent(`${selectedConnection.label} — portfolio conversation`)}`}
                     data-cursor="write"
                   >
                     {selectedConnection.cta} <Mail size={18} aria-hidden="true" />
