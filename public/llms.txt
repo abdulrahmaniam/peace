@@ -5,7 +5,7 @@
 This is a single-page site. All sections are reachable from the home page via in-page anchors.
 
 ## About
-- [Home](https://REPLACE_WITH_YOUR_DOMAIN/): Manifesto, featured work, experiments, principles, and contact paths.
+- [Home](https://peacelover3.netlify.app/): Manifesto, featured work, experiments, principles, and contact paths.
 
 ## Featured work
 - [Peace Projection](https://peaceprojection.netlify.app/): A student-led digital resistance helping Muslims reclaim focus, question normalized online habits, and build a life directed by faith instead of feeds.
