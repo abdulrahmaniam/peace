@@ -38,11 +38,11 @@ export const featuredProjects: Project[] = [
   {
     id: 'dynamic-geek',
     name: 'Dynamic Geek',
-    eyebrow: 'A home for product work',
-    role: 'Company · Product work · Technology',
-    status: 'Site maintenance',
+    eyebrow: 'Software development studio',
+    role: 'Product studio · Software development',
+    status: 'Live',
     description:
-      'A technology company and working ground for digital products, experiments, and collaborations. The public website is currently being repaired.',
+      'A software development studio that designs and builds digital products, custom applications, and useful tools.',
     href: 'https://dynamicgeek.net/',
     accent: '#e8fd91',
     featured: true,

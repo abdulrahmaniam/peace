@@ -1,34 +1,25 @@
-# AbdulRahman / Peace
+# Abdul Rahman — Portfolio
 
-> Personal portfolio of AbdulRahman ("Peace") — a Muslim, builder, independent thinker, and founder of Peace Projection, based in Islamabad, Pakistan. Not for hire, but open to meaningful opportunities and good conversations.
+> Public portfolio of Abdul Rahman. It presents selected work across software products, web development, and digital initiatives.
 
-This is a single-page site. All sections are reachable from the home page via in-page anchors.
+This is a single-page portfolio. The public page contains the featured work, supporting experiments, and contact information.
 
-## About
-- [Home](https://peacelover3.netlify.app/): Manifesto, featured work, experiments, principles, and contact paths.
+## Portfolio
+- [Portfolio home](https://peacelover3.netlify.app/): Overview of selected work and public contact information.
+- [Portfolio details](https://peacelover3.netlify.app/portfolio.md): Markdown version of the public portfolio for readers and automated systems.
 
-## Featured work
-- [Peace Projection](https://peaceprojection.netlify.app/): A student-led digital resistance helping Muslims reclaim focus, question normalized online habits, and build a life directed by faith instead of feeds.
-- [OpinionPoll](https://opinionpoll.pk/): A survey platform for organizations needing faster creation, deeper customization, and AI-assisted response intelligence.
-- [Dynamic Geek](https://dynamicgeek.net/): A technology company and working ground for digital products, experiments, and collaborations (site currently being repaired).
+## Selected work
+- [Peace Projection](https://peaceprojection.netlify.app/): A student-led digital initiative helping Muslims reclaim focus, question normalized online habits, and build a life directed by faith rather than feeds.
+- [OpinionPoll](https://opinionpoll.pk/): A survey platform for organizations that need faster creation, deeper customization, and AI-assisted response intelligence.
+- [Dynamic Geek](https://dynamicgeek.net/): A live software development studio that designs and builds digital products, custom applications, and useful tools.
 - [VibeLogics](https://vibelogics.com/): An Islamabad-based technology company working across software, IT services, cloud, security, and product development.
 
-## Experiments
-- Taqwa — habit companion for daily reflection and self-accountability.
-- StudyVault — collaborative study app (React Native).
-- PixelDash — game-jam build.
-- SpaceVenture — interactive fiction.
-- IOAI — web experiment.
+## Supporting work
+- [StudyVault](https://github.com/peacelover3/StudyVault): Archived React Native collaborative-study application.
+- [PixelDash](https://peacelover3.itch.io/pixelsdash): Completed game-jam experiment.
+- [SpaceVenture](https://space-wars-phi.vercel.app/): Public interactive-fiction experiment.
+- [IOAI](https://ioaipak.netlify.app/): Public web experiment.
 
-## Principles
-- Ship what you would defend.
-- Question the default.
-- Build for the quiet majority.
-- Become the prayer — be the person someone needs.
-
-## Contact
+## Contact and source
 - Email: abdulrahman.tech@proton.me
 - GitHub: https://github.com/peacelover3
-- Instagram: https://instagram.com/peaceloverr3
-- YouTube: https://www.youtube.com/@peaceloverr3
-- itch.io: https://peacelover3.itch.io
